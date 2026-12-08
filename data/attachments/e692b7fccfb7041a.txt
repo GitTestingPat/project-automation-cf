@@ -1,2 +1,0 @@
-✅ Usuario de prueba creado en fixture 'user_token': fixture_user_14314_urv@test.com
-✅ Reserva cancelada exitosamente. ID: bkg-723cf454

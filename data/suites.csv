@@ -1,117 +1,100 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Fri Dec 04 17:22:27 GMT-03:00 2026","Fri Dec 04 17:22:57 GMT-03:00 2026","29178","web_tests.tests_shophub","test_womens_clothes","","","","test_navigate_to_womens_clothes","
-    TC-WEB-03: Ir a ""Women's Clothes"".
-    REFACTORIZADO v2: Cubre get_category_title, get_product_cards,
-    get_first_product_link del POM CategoryPage.
+"passed","Mon Dec 07 21:54:01 GMT-03:00 2026","Mon Dec 07 21:54:03 GMT-03:00 2026","1689","api_tests","test_user_login_invalid","","","","test_login_with_invalid_password","
+    TC-API-04: Login con contraseña incorrecta.
     "
-"failed","Fri Dec 04 17:01:16 GMT-03:00 2026","Fri Dec 04 17:01:31 GMT-03:00 2026","14864","web_tests.tests_fake_cinema","test_attempt_enter_text_in_numeric_fields_during_checkout","","","","test_attempt_to_enter_text_in_numeric_fields",""
-"passed","Fri Dec 04 17:08:09 GMT-03:00 2026","Fri Dec 04 17:08:23 GMT-03:00 2026","13399","web_tests.tests_fake_cinema","test_seat_selection_occupied","","","","test_cannot_select_occupied_seat","
-    TC-WEB-41: Validación de asiento ocupado
+"passed","Mon Dec 07 21:54:00 GMT-03:00 2026","Mon Dec 07 21:54:01 GMT-03:00 2026","1803","api_tests","test_update_user","","","","test_update_user_as_admin","
+    TC-API-08: Actualizar usuario.
+    Este test recibe 'admin_token' y 'new_user_data' de los fixtures.
     "
-"passed","Fri Dec 04 16:59:01 GMT-03:00 2026","Fri Dec 04 16:59:01 GMT-03:00 2026","83","api_tests","test_response_time","","","","test_get_airports_response_time_under_2_seconds","
-    Verificar que el endpoint /airports responda en menos de 2 segundos.
-    "
-"passed","Fri Dec 04 17:07:30 GMT-03:00 2026","Fri Dec 04 17:07:45 GMT-03:00 2026","14921","web_tests.tests_fake_cinema","test_navigate_to_checkout","","","","test_navigate_to_checkout","
-    TC-WEB-21: Navegación al Checkout
-    "
-"passed","Fri Dec 04 17:01:46 GMT-03:00 2026","Fri Dec 04 17:02:06 GMT-03:00 2026","19922","web_tests.tests_fake_cinema","test_attempt_purchase_with_empty_name_field","","","","test_attempt_purchase_with_empty_name_field","
+"broken","Mon Dec 07 21:56:33 GMT-03:00 2026","Mon Dec 07 22:05:31 GMT-03:00 2026","537502","web_tests.tests_fake_cinema","test_attempt_purchase_with_empty_name_field","","","","test_attempt_purchase_with_empty_name_field","
     TC-WEB-37: Intento de Pago con Campo de Nombre Vacío
     Esta prueba verifica que aparece un mensaje de error: ""Completa este campo"".
     El formulario no se envía y el botón queda inactivo hasta completar el campo.
     "
-"failed","Fri Dec 04 17:14:09 GMT-03:00 2026","Fri Dec 04 17:14:09 GMT-03:00 2026","800","web_tests.tests_fake_cinema","test_wheelchair_accessibility","","","","test_wheelchair_accessibility_button","
-    TC-WEB-31: Verifica que se pueda hacer clic en el icono de ""Silla de ruedas"" en la sala.
-    La prueba debe fallar porque el botón del icono de silla de ruedas no hace nada.
+"passed","Tue Dec 08 00:11:05 GMT-03:00 2026","Tue Dec 08 00:11:05 GMT-03:00 2026","402","web_tests.tests_shophub","test_search_product_by_nonexistent_name","","","","test_search_product_by_nonexistent_name","
+    TC-WEB-12: Buscar producto por nombre inexistente.
+    Dado que la tienda de prueba no tiene funcionalidad de búsqueda implementada,
+    esta prueba valida que el campo de búsqueda acepte cualquier texto sin errores,
+    y que la página no se rompa al realizar la búsqueda.
     "
-"passed","Fri Dec 04 16:58:52 GMT-03:00 2026","Fri Dec 04 16:58:52 GMT-03:00 2026","75","api_tests","test_get_booking","","","","test_get_booking_by_id","
-    TC-API-22: Obtener reserva.
+"failed","Tue Dec 08 00:08:05 GMT-03:00 2026","Tue Dec 08 00:08:06 GMT-03:00 2026","1056","web_tests.tests_fake_cinema","test_selection_aditional_food","","","","test_add_food_to_cart","
+       TC-WEB-28: Selección de comida adicional
     "
-"passed","Fri Dec 04 17:07:16 GMT-03:00 2026","Fri Dec 04 17:07:16 GMT-03:00 2026","735","web_tests.tests_fake_cinema","test_home_page_access","","","","test_verify_home_page_access","
-    TC-WEB-15: Verificación del Acceso a la Página Principal
-    "
-"skipped","Fri Dec 04 17:19:10 GMT-03:00 2026","Fri Dec 04 17:19:33 GMT-03:00 2026","22677","web_tests.tests_shophub","test_shophub_signup_existing_email","","","","test_register_with_existing_email","
-    TC-WEB-07: Registrar con email ya existente (Negativo).
-    Este test recibe 'driver' del fixture.
-
-    REFACTORIZADO: Usa signup_page.get_error_message() del POM en vez de
-    driver.find_element(By.CSS_SELECTOR, "".error-message, .alert-danger"").
-    "
-"passed","Fri Dec 04 16:58:48 GMT-03:00 2026","Fri Dec 04 16:58:48 GMT-03:00 2026","74","api_tests","test_flight_search_nyc_lon","","","","test_list_airports",""
-"passed","Fri Dec 04 16:59:01 GMT-03:00 2026","Fri Dec 04 16:59:01 GMT-03:00 2026","89","api_tests","test_list_users","","","","test_list_users_as_admin","
-    TC-API-05: Listar todos los usuarios (autenticado).
-    Este test recibe 'admin_token' de los fixtures.
-    "
-"passed","Fri Dec 04 16:59:08 GMT-03:00 2026","Fri Dec 04 16:59:10 GMT-03:00 2026","1651","api_tests","test_user_login_invalid","","","","test_login_with_invalid_password","
-    TC-API-04: Login con contraseña incorrecta.
-    "
-"passed","Fri Dec 04 17:12:37 GMT-03:00 2026","Fri Dec 04 17:13:52 GMT-03:00 2026","74313","web_tests.tests_fake_cinema","test_select_ticket_type","","","","test_confirm_ticket_type","
-    TC-WEB-19: Confirmación de Tipo de Boleto
-    REFACTORIZADO: Usa más métodos del POM para aumentar cobertura.
-    "
-"passed","Fri Dec 04 17:00:28 GMT-03:00 2026","Fri Dec 04 17:01:03 GMT-03:00 2026","34451","pytest_bdd_tests","test_login","","","","test_usuario_inicia_sesión_con_credenciales_válidas","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/login_pytestbdd.feature: Usuario inicia sesión con credenciales válidas"
-"passed","Fri Dec 04 16:58:38 GMT-03:00 2026","Fri Dec 04 16:58:38 GMT-03:00 2026","69","api_tests","test_create_airport","","","","test_create_airport","
-    TC-API-11: Crear aeropuerto.
-    Este test recibe 'admin_token' de los fixtures.
-    "
-"passed","Fri Dec 04 16:58:41 GMT-03:00 2026","Fri Dec 04 16:58:41 GMT-03:00 2026","66","api_tests","test_create_flight","","","","test_create_flight_as_admin","
-    TC-API-16: Crear vuelo.
-    Este test recibe 'admin_token' y 'test_aircraft_id' de los fixtures.
-    "
-"failed","Fri Dec 04 17:06:14 GMT-03:00 2026","Fri Dec 04 17:06:37 GMT-03:00 2026","22971","web_tests.tests_fake_cinema","test_email_validation","","","","test_reject_invalid_email_format","
-    TC-WEB-33: Validación de Email Inválido
-    ⚠️ ESTA PRUEBA DOCUMENTA UN BUG: La app acepta emails inválidos como 'admin@demo'
-    RESULTADO ESPERADO: Debería rechazar el email y quedarse en checkout
-    RESULTADO REAL: Permite avanzar a confirmation (BUG)
-    "
-"passed","Fri Dec 04 16:58:55 GMT-03:00 2026","Fri Dec 04 16:58:55 GMT-03:00 2026","87","api_tests","test_get_my_profile","","","","test_get_my_profile_as_regular_user","
+"passed","Mon Dec 07 21:53:45 GMT-03:00 2026","Mon Dec 07 21:53:45 GMT-03:00 2026","193","api_tests","test_get_my_profile","","","","test_get_my_profile_as_regular_user","
     TC-API-07b: Obtener mi perfil como usuario regular.
     ✅ COBERTURA: Usa fixture auth_token (conftest líneas 78-134) que creaba 0 consumers.
     "
-"passed","Fri Dec 04 16:59:13 GMT-03:00 2026","Fri Dec 04 16:59:32 GMT-03:00 2026","19221","pytest_bdd_tests","test_cinema_navigation","","","","test_verificar_acceso_a_la_página_principal_del_cine","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/cinema_navigation_pytestbdd.feature: Verificar acceso a la página principal del cine"
-"passed","Fri Dec 04 17:16:42 GMT-03:00 2026","Fri Dec 04 17:16:53 GMT-03:00 2026","10461","web_tests.tests_shophub","test_empty_cart","","","","test_empty_cart_shows_no_items","
-    TC-WEB-10b: Verificar que el carrito vacío no tiene items.
-    Navega directamente al carrito sin agregar productos.
+"passed","Mon Dec 07 21:53:53 GMT-03:00 2026","Mon Dec 07 21:53:53 GMT-03:00 2026","168","api_tests","test_response_time","","","","test_get_airports_response_time_under_2_seconds","
+    Verificar que el endpoint /airports responda en menos de 2 segundos.
+    "
+"skipped","Tue Dec 08 00:14:14 GMT-03:00 2026","Tue Dec 08 00:16:41 GMT-03:00 2026","147296","web_tests.tests_shophub","test_view_cart_contents","","","","test_view_cart_content_as_logged_in_user","
+    Caso de prueba: TC-WEB-10: Ver contenido del carrito
+    Objetivo: Verificar que un usuario autenticado pueda ver el contenido de su carrito de compras.
+    Esta prueba requiere un usuario autenticado y un producto agregado al carrito.
 
-    COBERTURA: Ejecuta la rama 'except TimeoutException' de CartPage.get_cart_items(),
-    donde el mensaje 'Your Cart is Empty' permanece visible → retorna lista vacía.
+    REFACTORIZADO: Usa métodos POM de LoginPage, CategoryPage, ProductPage y CartPage
+    en lugar de manipular el driver directamente.
     "
-"failed","Fri Dec 04 17:13:53 GMT-03:00 2026","Fri Dec 04 17:14:07 GMT-03:00 2026","13751","web_tests.tests_fake_cinema","test_using_navigation_buttons_without_saved_data","","","","test_cart_persists_after_page_reload",""
-"passed","Fri Dec 04 17:02:59 GMT-03:00 2026","Fri Dec 04 17:03:28 GMT-03:00 2026","29181","web_tests.tests_fake_cinema","test_attempt_return_home_page_from_cart","","","","test_test_attempt_return_home_page_from_cart_without_purchase","
-    TC-WEB-42: Verifica que el sistema redirige a la página principal.
-    Resultado esperado: el carrito no se vacía automáticamente o se mantiene con sesión de compra abierta.
+"passed","Tue Dec 08 00:06:36 GMT-03:00 2026","Tue Dec 08 00:06:36 GMT-03:00 2026","577","web_tests.tests_fake_cinema","test_select_movie_from_billboard","","","","test_select_movie_from_billboard","
+    TC-WEB-16: Selección de Película desde la Cartelera
+    - Descripción: Validar que el usuario pueda seleccionar 'Jurassic World: Renace' desde la cartelera.
+    - Resultado esperado: Se redirige al detalle de la película y muestra su título.
     "
-"passed","Fri Dec 04 16:58:46 GMT-03:00 2026","Fri Dec 04 16:58:46 GMT-03:00 2026","52","api_tests","test_delete_flight","","","","test_delete_flight_as_admin","
-    TC-API-19: Eliminar vuelo.
-    Este test recibe 'admin_token' y 'flight_id' de los fixtures.
+"passed","Mon Dec 07 21:55:08 GMT-03:00 2026","Mon Dec 07 21:55:49 GMT-03:00 2026","41316","pytest_bdd_tests","test_login","","","","test_usuario_inicia_sesión_con_credenciales_válidas","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/login_pytestbdd.feature: Usuario inicia sesión con credenciales válidas"
+"passed","Tue Dec 08 00:16:42 GMT-03:00 2026","Tue Dec 08 00:17:07 GMT-03:00 2026","25258","web_tests.tests_shophub","test_womens_clothes","","","","test_navigate_to_womens_clothes","
+    TC-WEB-03: Ir a ""Women's Clothes"".
+    REFACTORIZADO v2: Cubre get_category_title, get_product_cards,
+    get_first_product_link del POM CategoryPage.
     "
-"failed","Fri Dec 04 17:04:12 GMT-03:00 2026","Fri Dec 04 17:04:34 GMT-03:00 2026","22469","web_tests.tests_fake_cinema","test_attempt_to_pay_with_invalid_cvv","","","","test_attempt_to_pay_with_invalid_cvv_field","
-    TC-WEB-40: Intento de Pago con CVV Inválido
-    Esta prueba verifica que se muestra un mensaje de error: ""CVV debe tener exactamente 3 dígitos"".
-    El sistema no permite continuar. El formulario no se envía.
-    El usuario no puede continuar con el pago.
-
-    ⚠️ VERDAD FUNCIONAL ACTUAL: El sistema NO muestra mensaje de error y permite continuar.
-    Esta prueba debe FALLAR hasta que se implemente la validación adecuada.
+"passed","Mon Dec 07 21:53:37 GMT-03:00 2026","Mon Dec 07 21:53:37 GMT-03:00 2026","134","api_tests","test_get_aircraft","","","","test_get_aircraft_by_id","
+    TC-API-28: Obtener aeronave por ID.
+    Este test recibe 'admin_token' y 'test_aircraft_id_for_get' de los fixtures.
     "
-"failed","Fri Dec 04 16:59:32 GMT-03:00 2026","Fri Dec 04 16:59:54 GMT-03:00 2026","22026","pytest_bdd_tests","test_cinema_navigation","","","","test_seleccionar_película_desde_la_cartelera","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/cinema_navigation_pytestbdd.feature: Seleccionar película desde la cartelera"
-"passed","Fri Dec 04 16:58:37 GMT-03:00 2026","Fri Dec 04 16:58:37 GMT-03:00 2026","44","api_tests","test_client_error","","","","test_client_error_endpoint_returns_400","
-    TC-API-30: Probar error 400.
+"broken","Mon Dec 07 23:44:25 GMT-03:00 2026","Mon Dec 07 23:53:23 GMT-03:00 2026","537873","web_tests.tests_fake_cinema","test_navigate_to_checkout","","","","test_navigate_to_checkout","
+    TC-WEB-21: Navegación al Checkout
     "
-"failed","Fri Dec 04 16:58:52 GMT-03:00 2026","Fri Dec 04 16:58:52 GMT-03:00 2026","81","api_tests","test_get_my_profile","","","","test_get_my_profile","
-    TC-API-07: Obtener mi perfil.
+"skipped","Mon Dec 07 21:53:41 GMT-03:00 2026","Mon Dec 07 21:53:41 GMT-03:00 2026","0","api_tests","test_get_flight","","","","test_get_flight_by_id","
+    TC-API-17: Obtener vuelo.
+    "
+"broken","Mon Dec 07 23:08:19 GMT-03:00 2026","Mon Dec 07 23:17:16 GMT-03:00 2026","537533","web_tests.tests_fake_cinema","test_cart_visualization","","","","test_cart_visualization_before_payment","
+    TC-WEB-20: Visualización del Carrito antes del Pago
+    REFACTORIZADO: Cubre más métodos POM (is_summary_page_loaded, is_pay_button_visible,
+    get_summary_adults_text, get_summary_total_price_text).
+    "
+"broken","Mon Dec 07 22:32:27 GMT-03:00 2026","Mon Dec 07 22:41:24 GMT-03:00 2026","537549","web_tests.tests_fake_cinema","test_attempt_to_pay_empty_email_field","","","","test_attempt_to_pay_empty_email_field","
+    TC-WEB-38: Intento de Pago con Campo Correo Electrónico Vacío
+    Esta prueba verifica que se muestra un mensaje de error: ""Completa este campo"".
+    El formulario no se envía. El usuario no puede continuar con el pago.
+    "
+"failed","Mon Dec 07 21:53:49 GMT-03:00 2026","Mon Dec 07 21:53:49 GMT-03:00 2026","112","api_tests","test_list_aircrafts","","","","test_list_aircrafts_as_admin","
+    TC-API-26: Listar aeronaves.
     Este test recibe 'admin_token' de los fixtures.
     "
-"passed","Fri Dec 04 17:14:07 GMT-03:00 2026","Fri Dec 04 17:14:08 GMT-03:00 2026","614","web_tests.tests_fake_cinema","test_validation_film_classification","","","","test_verify_film_classification_labels","
-    TC-WEB-29: Verifica que aparezca el texto de la clasificación en cada película.
-    Las clasificaciones esperadas son: A, B, B15, C.
+"passed","Tue Dec 08 00:02:22 GMT-03:00 2026","Tue Dec 08 00:02:36 GMT-03:00 2026","13640","web_tests.tests_fake_cinema","test_seat_selection_occupied","","","","test_cannot_select_occupied_seat","
+    TC-WEB-41: Validación de asiento ocupado
     "
-"passed","Fri Dec 04 17:14:08 GMT-03:00 2026","Fri Dec 04 17:14:08 GMT-03:00 2026","241","web_tests.tests_fake_cinema","test_verify_name_title","","","","test_homepage_has_hero_text",""
-"passed","Fri Dec 04 17:16:54 GMT-03:00 2026","Fri Dec 04 17:16:54 GMT-03:00 2026","187","web_tests.tests_shophub","test_shophub_homepage","","","","test_can_open_shophub_and_check_title",""
-"passed","Fri Dec 04 17:16:55 GMT-03:00 2026","Fri Dec 04 17:17:06 GMT-03:00 2026","10301","web_tests.tests_shophub","test_shophub_homepage","","","","test_shophub_search_uses_homepage_methods","
-    COBERTURA: Cubre los métodos search_product() y get_products_count() del POM HomePage.
-    Verifica que la búsqueda funcione a través del POM.
+"passed","Tue Dec 08 00:11:19 GMT-03:00 2026","Tue Dec 08 00:11:29 GMT-03:00 2026","10323","web_tests.tests_shophub","test_shophub_homepage","","","","test_login_button_visible_before_login","
+    COBERTURA: Cubre los métodos is_login_button_visible() e is_logout_button_visible()
+    del POM HomePage. Verifica el estado de botones cuando NO hay sesión.
     "
-"passed","Fri Dec 04 16:59:11 GMT-03:00 2026","Fri Dec 04 16:59:13 GMT-03:00 2026","1601","api_tests","test_user_schema","","","","test_signup_returns_valid_schema","
+"passed","Mon Dec 07 21:55:50 GMT-03:00 2026","Mon Dec 07 21:55:51 GMT-03:00 2026","1005","pytest_bdd_tests","test_shophub_homepage","","","","test_navegar_a_la_categoría_mens_clothes","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/shophub_homepage_pytestbdd.feature: Navegar a la categoría Men's Clothes"
+"broken","Tue Dec 08 00:10:31 GMT-03:00 2026","Tue Dec 08 00:10:52 GMT-03:00 2026","21406","web_tests.tests_shophub","test_add_product_to_cart_not_logged_in","","","","test_add_product_to_cart_as_guest","
+    TC-WEB-09: Agregar producto al carrito (no logueado).
+
+    Validaciones completas:
+    - Estado inicial del carrito (vacío o con contador 0)
+    - Navegación a categoría correcta
+    - Producto visible antes de agregar
+    - Feedback visual al agregar (badge, animación, mensaje)
+    - Incremento del contador del carrito
+    - Producto aparece en la página del carrito
+    - Datos del producto correctos (nombre, precio)
+    "
+"passed","Tue Dec 08 00:11:04 GMT-03:00 2026","Tue Dec 08 00:11:04 GMT-03:00 2026","368","web_tests.tests_shophub","test_find_product_by_existing_name","","","","test_search_input_accepts_text","
+    TC-WEB-11: Verificar que el campo de búsqueda acepta texto.
+    La prueba valida que el campo de búsqueda esté presente y funcional dentro de la UI.
+    "
+"passed","Mon Dec 07 21:54:05 GMT-03:00 2026","Mon Dec 07 21:54:07 GMT-03:00 2026","1796","api_tests","test_user_schema","","","","test_signup_returns_valid_schema","
     TC-API-01: Registrar usuario válido
 
     Precondiciones:
@@ -128,208 +111,98 @@
     - Código: 201 Created
     - Respuesta cumple con USER_SCHEMA
     "
-"broken","Fri Dec 04 16:59:54 GMT-03:00 2026","Fri Dec 04 17:00:28 GMT-03:00 2026","33989","pytest_bdd_tests","test_cinema_navigation","","","","test_seleccionar_asiento_en_la_sala","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/cinema_navigation_pytestbdd.feature: Seleccionar asiento en la sala"
-"passed","Fri Dec 04 17:08:23 GMT-03:00 2026","Fri Dec 04 17:12:08 GMT-03:00 2026","224998","web_tests.tests_fake_cinema","test_select_and_deselect_multiple_seats","","","","test_select_and_deselect_multiple_seats","
+"passed","Mon Dec 07 21:54:07 GMT-03:00 2026","Mon Dec 07 21:54:11 GMT-03:00 2026","4204","pytest_bdd_tests","test_cinema_navigation","","","","test_verificar_acceso_a_la_página_principal_del_cine","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/cinema_navigation_pytestbdd.feature: Verificar acceso a la página principal del cine"
+"broken","Mon Dec 07 22:41:25 GMT-03:00 2026","Mon Dec 07 22:50:22 GMT-03:00 2026","537118","web_tests.tests_fake_cinema","test_attempt_to_pay_with_empty_card_number_field","","","","test_attempt_to_pay_with_empty_card_number_field","
+    TC-WEB-39: Intento de Pago con Campo de Número de Tarjeta Vacío
+    Esta prueba verifica que se muestra un mensaje de error: ""Completa este campo"".
+    El sistema no permite continuar. El formulario no se envía. El usuario no puede continuar con el pago.
+    "
+"broken","Mon Dec 07 22:14:30 GMT-03:00 2026","Mon Dec 07 22:23:28 GMT-03:00 2026","538012","web_tests.tests_fake_cinema","test_attempt_purchase_with_previously_used_email_adress","","","","test_attempt_purchase_with_previously_used_email_adress","
+    TC-WEB-46: Intento de compra con email utilizado anteriormente
+    Esta prueba verifica que el sistema permite el uso del email. No se muestra error ni restricción.
+    "
+"passed","Mon Dec 07 21:53:37 GMT-03:00 2026","Mon Dec 07 21:53:37 GMT-03:00 2026","103","api_tests","test_delete_user","","","","test_delete_user_as_admin","
+    TC-API-09: Eliminar usuario.
+    Este test recibe 'admin_token' y 'test_user_id_to_delete' de los fixtures.
+    "
+"passed","Mon Dec 07 21:53:25 GMT-03:00 2026","Mon Dec 07 21:53:25 GMT-03:00 2026","127","api_tests","test_create_airport","","","","test_create_airport","
+    TC-API-11: Crear aeropuerto.
+    Este test recibe 'admin_token' de los fixtures.
+    "
+"passed","Mon Dec 07 21:52:49 GMT-03:00 2026","Mon Dec 07 21:53:21 GMT-03:00 2026","31199","api_tests","test_airports_list","","","","test_list_airports",""
+"passed","Tue Dec 08 00:11:07 GMT-03:00 2026","Tue Dec 08 00:11:17 GMT-03:00 2026","10366","web_tests.tests_shophub","test_shophub_homepage","","","","test_shophub_search_uses_homepage_methods","
+    COBERTURA: Cubre los métodos search_product() y get_products_count() del POM HomePage.
+    Verifica que la búsqueda funcione a través del POM.
+    "
+"broken","Mon Dec 07 21:54:33 GMT-03:00 2026","Mon Dec 07 21:55:08 GMT-03:00 2026","34138","pytest_bdd_tests","test_cinema_navigation","","","","test_seleccionar_asiento_en_la_sala","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/cinema_navigation_pytestbdd.feature: Seleccionar asiento en la sala"
+"passed","Mon Dec 07 21:55:49 GMT-03:00 2026","Mon Dec 07 21:55:50 GMT-03:00 2026","575","pytest_bdd_tests","test_shophub_homepage","","","","test_verificar_carga_de_la_página_principal","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/shophub_homepage_pytestbdd.feature: Verificar carga de la página principal"
+"skipped","Mon Dec 07 21:53:59 GMT-03:00 2026","Mon Dec 07 21:53:59 GMT-03:00 2026","132","api_tests","test_update_booking_status","","","","test_update_booking_status_as_admin","
+    TC-API-34: Actualizar estado de reserva.
+    Este test recibe 'admin_token' y 'test_booking_id' de los fixtures.
+    "
+"failed","Mon Dec 07 21:53:33 GMT-03:00 2026","Mon Dec 07 21:53:33 GMT-03:00 2026","119","api_tests","test_create_payment","","","","test_create_payment_as_user","
+    TC-API-24: Crear pago.
+    Este test recibe 'user_token' y 'test_booking_id' de los fixtures.
+    "
+"failed","Mon Dec 07 21:56:03 GMT-03:00 2026","Mon Dec 07 21:56:18 GMT-03:00 2026","15079","web_tests.tests_fake_cinema","test_attempt_enter_text_in_numeric_fields_during_checkout","","","","test_attempt_to_enter_text_in_numeric_fields",""
+"passed","Mon Dec 07 21:53:55 GMT-03:00 2026","Mon Dec 07 21:53:55 GMT-03:00 2026","123","api_tests","test_success_but_error","","","","test_success_but_error_endpoint","
+    TC-API-29: Probar endpoint que simula éxito con error.
+    "
+"passed","Tue Dec 08 00:11:06 GMT-03:00 2026","Tue Dec 08 00:11:07 GMT-03:00 2026","572","web_tests.tests_shophub","test_shophub_homepage","","","","test_can_click_mens_category",""
+"passed","Tue Dec 08 00:02:36 GMT-03:00 2026","Tue Dec 08 00:06:21 GMT-03:00 2026","225410","web_tests.tests_fake_cinema","test_select_and_deselect_multiple_seats","","","","test_select_and_deselect_multiple_seats","
     TC-WEB-26 y TC-WEB-27: Selección y Deselección de Múltiples Asientos
     - Descripción: Validar que el usuario pueda seleccionar múltiples asientos y luego cancelar/deseleccionarlos.
     - Resultado esperado:
         1. Los asientos se marcan como seleccionados y el precio total refleja la suma correcta.
         2. Al deseleccionar, el precio total desaparece o vuelve a cero, y los asientos vuelven a estado disponible.
     "
-"failed","Fri Dec 04 16:58:48 GMT-03:00 2026","Fri Dec 04 16:58:48 GMT-03:00 2026","0","api_tests","test_get_aircraft","","","","test_get_aircraft_by_id","
-    TC-API-28: Obtener aeronave por ID.
-    Este test recibe 'admin_token' y 'test_aircraft_id_for_get' de los fixtures.
+"broken","Mon Dec 07 23:35:26 GMT-03:00 2026","Mon Dec 07 23:44:24 GMT-03:00 2026","538175","web_tests.tests_fake_cinema","test_movie_navigation","","","","test_navigate_to_movie_detail_and_verify_title","
+    TC-WEB-14: Verificar información de película (CORREGIDO USANDO POM)
     "
-"passed","Fri Dec 04 17:02:21 GMT-03:00 2026","Fri Dec 04 17:02:59 GMT-03:00 2026","37846","web_tests.tests_fake_cinema","test_attempt_purchase_with_previously_used_email_adress","","","","test_attempt_purchase_with_previously_used_email_adress","
-    TC-WEB-46: Intento de compra con email utilizado anteriormente
-    Esta prueba verifica que el sistema permite el uso del email. No se muestra error ni restricción.
-    "
-"passed","Fri Dec 04 16:59:13 GMT-03:00 2026","Fri Dec 04 16:59:13 GMT-03:00 2026","65","api_tests","test_user_signup_invalid","","","","test_signup_with_invalid_email","
-    TC-API-02: Registrar con email inválido (Negativo).
-    "
-"passed","Fri Dec 04 16:59:00 GMT-03:00 2026","Fri Dec 04 16:59:01 GMT-03:00 2026","63","api_tests","test_list_user_bookings","","","","test_list_user_bookings_as_authenticated_user","
-    TC-API-20: Listar reservas del usuario.
-    Este test recibe 'user_token', 'admin_token' y 'aircraft_id' de los fixtures.
-    "
-"passed","Fri Dec 04 17:17:06 GMT-03:00 2026","Fri Dec 04 17:17:06 GMT-03:00 2026","499","web_tests.tests_shophub","test_shophub_homepage","","","","test_click_category_by_visible_text","
+"failed","Mon Dec 07 21:54:11 GMT-03:00 2026","Mon Dec 07 21:54:33 GMT-03:00 2026","22270","pytest_bdd_tests","test_cinema_navigation","","","","test_seleccionar_película_desde_la_cartelera","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/cinema_navigation_pytestbdd.feature: Seleccionar película desde la cartelera"
+"passed","Tue Dec 08 00:11:18 GMT-03:00 2026","Tue Dec 08 00:11:18 GMT-03:00 2026","578","web_tests.tests_shophub","test_shophub_homepage","","","","test_click_category_by_visible_text","
     COBERTURA: Cubre el método click_category_by_visible_text() del POM HomePage.
     Este método busca categorías por texto visible en vez de por localizador fijo.
     "
-"passed","Fri Dec 04 17:19:33 GMT-03:00 2026","Fri Dec 04 17:20:07 GMT-03:00 2026","33631","web_tests.tests_shophub","test_shophub_signup_valid","","","","test_register_new_user_with_valid_credentials","
-    TC-WEB-06: Registrar nuevo usuario con datos válidos.
-    Este test recibe 'driver' del fixture.
+"passed","Tue Dec 08 00:08:22 GMT-03:00 2026","Tue Dec 08 00:08:23 GMT-03:00 2026","360","web_tests.tests_fake_cinema","test_verify_name_title","","","","test_homepage_has_hero_text",""
+"passed","Tue Dec 08 00:06:51 GMT-03:00 2026","Tue Dec 08 00:08:05 GMT-03:00 2026","74060","web_tests.tests_fake_cinema","test_select_ticket_type","","","","test_confirm_ticket_type","
+    TC-WEB-19: Confirmación de Tipo de Boleto
+    REFACTORIZADO: Usa más métodos del POM para aumentar cobertura.
     "
-"failed","Fri Dec 04 16:58:57 GMT-03:00 2026","Fri Dec 04 16:58:57 GMT-03:00 2026","86","api_tests","test_list_aircrafts","","","","test_list_aircrafts_as_admin","
-    TC-API-26: Listar aeronaves.
-    Este test recibe 'admin_token' de los fixtures.
+"failed","Mon Dec 07 23:35:14 GMT-03:00 2026","Mon Dec 07 23:35:25 GMT-03:00 2026","10652","web_tests.tests_fake_cinema","test_filtered_by_cinema","","","","test_filtered_by_cinema",""
+"failed","Tue Dec 08 00:08:23 GMT-03:00 2026","Tue Dec 08 00:08:24 GMT-03:00 2026","1043","web_tests.tests_fake_cinema","test_wheelchair_accessibility","","","","test_wheelchair_accessibility_button","
+    TC-WEB-31: Verifica que se pueda hacer clic en el icono de ""Silla de ruedas"" en la sala.
+    La prueba debe fallar porque el botón del icono de silla de ruedas no hace nada.
     "
-"passed","Fri Dec 04 16:59:10 GMT-03:00 2026","Fri Dec 04 16:59:11 GMT-03:00 2026","1603","api_tests","test_user_login_valid","","","","test_login_with_valid_credentials","
-    TC-API-03: Iniciar sesión con credenciales válidas.
+"skipped","Mon Dec 07 21:53:29 GMT-03:00 2026","Mon Dec 07 21:53:29 GMT-03:00 2026","0","api_tests","test_create_flight","","","","test_create_flight_as_admin","
+    TC-API-16: Crear vuelo.
+    Este test recibe 'admin_token' y 'test_aircraft_id' de los fixtures.
     "
-"skipped","Fri Dec 04 17:18:26 GMT-03:00 2026","Fri Dec 04 17:19:10 GMT-03:00 2026","44345","web_tests.tests_shophub","test_shophub_login","","","","test_failed_login","
-    Verificar el comportamiento al ingresar credenciales inválidas.
-
-    Validaciones completas:
-    - Usuario permanece en página de login
-    - Mensaje de error visible (o comportamiento alternativo documentado)
-    - Estado NO cambia a logueado
-    - Botón Login sigue presente
-    "
-"passed","Fri Dec 04 17:17:07 GMT-03:00 2026","Fri Dec 04 17:17:17 GMT-03:00 2026","10241","web_tests.tests_shophub","test_shophub_homepage","","","","test_login_button_visible_before_login","
-    COBERTURA: Cubre los métodos is_login_button_visible() e is_logout_button_visible()
-    del POM HomePage. Verifica el estado de botones cuando NO hay sesión.
-    "
-"passed","Fri Dec 04 16:59:02 GMT-03:00 2026","Fri Dec 04 16:59:02 GMT-03:00 2026","63","api_tests","test_success_but_error","","","","test_success_but_error_endpoint","
-    TC-API-29: Probar endpoint que simula éxito con error.
-    "
-"skipped","Fri Dec 04 16:58:46 GMT-03:00 2026","Fri Dec 04 16:58:46 GMT-03:00 2026","0","api_tests","test_delete_airport","","","","test_delete_airport_as_admin","
-    TC-API-14: Eliminar aeropuerto.
-    Este test recibe 'admin_token' y 'airport_iata_code' de los fixtures.
-    "
-"passed","Fri Dec 04 16:59:06 GMT-03:00 2026","Fri Dec 04 16:59:06 GMT-03:00 2026","102","api_tests","test_update_flight","","","","test_update_flight_as_admin","
-    TC-API-18: Actualizar vuelo.
-    Este test ahora recibe 'admin_token' y 'flight_id' de los fixtures.
-    "
-"passed","Fri Dec 04 17:16:55 GMT-03:00 2026","Fri Dec 04 17:16:55 GMT-03:00 2026","561","web_tests.tests_shophub","test_shophub_homepage","","","","test_can_click_mens_category",""
-"passed","Fri Dec 04 17:16:53 GMT-03:00 2026","Fri Dec 04 17:16:53 GMT-03:00 2026","286","web_tests.tests_shophub","test_find_product_by_existing_name","","","","test_search_input_accepts_text","
-    TC-WEB-11: Verificar que el campo de búsqueda acepta texto.
-    La prueba valida que el campo de búsqueda esté presente y funcional dentro de la UI.
-    "
-"passed","Fri Dec 04 16:58:37 GMT-03:00 2026","Fri Dec 04 16:58:38 GMT-03:00 2026","52","api_tests","test_create_aircraft","","","","test_create_aircraft_as_admin","
+"failed","Mon Dec 07 21:53:24 GMT-03:00 2026","Mon Dec 07 21:53:25 GMT-03:00 2026","131","api_tests","test_create_aircraft","","","","test_create_aircraft_as_admin","
     TC-API-27: Crear aeronave.
     Este test recibe 'admin_token' de los fixtures.
     "
-"passed","Fri Dec 04 17:01:31 GMT-03:00 2026","Fri Dec 04 17:01:46 GMT-03:00 2026","14451","web_tests.tests_fake_cinema","test_attempt_purchase_whithout_seat_selection","","","","test_attempt_purchase_whithout_seat_selection","
-    TC-WEB-35: Intento de Compra sin Selección de Asiento
-    La prueba que el botón ""Comprar boletos"" debe estar deshabilitado.
-    O bien, al intentar hacer clic, aparece un mensaje de error: ""Por favor, seleccione al menos un asiento"".
+"passed","Mon Dec 07 21:53:53 GMT-03:00 2026","Mon Dec 07 21:53:53 GMT-03:00 2026","114","api_tests","test_list_user_bookings","","","","test_list_user_bookings_as_authenticated_user","
+    TC-API-20: Listar reservas del usuario.
+    Este test recibe 'user_token', 'admin_token' y 'aircraft_id' de los fixtures.
     "
-"broken","Fri Dec 04 17:16:20 GMT-03:00 2026","Fri Dec 04 17:16:42 GMT-03:00 2026","21318","web_tests.tests_shophub","test_add_product_to_cart_not_logged_in","","","","test_add_product_to_cart_as_guest","
-    TC-WEB-09: Agregar producto al carrito (no logueado).
-
-    Validaciones completas:
-    - Estado inicial del carrito (vacío o con contador 0)
-    - Navegación a categoría correcta
-    - Producto visible antes de agregar
-    - Feedback visual al agregar (badge, animación, mensaje)
-    - Incremento del contador del carrito
-    - Producto aparece en la página del carrito
-    - Datos del producto correctos (nombre, precio)
+"passed","Mon Dec 07 21:53:41 GMT-03:00 2026","Mon Dec 07 21:53:42 GMT-03:00 2026","175","api_tests","test_get_my_profile","","","","test_get_my_profile","
+    TC-API-07: Obtener mi perfil.
+    Este test recibe 'admin_token' de los fixtures.
     "
-"passed","Fri Dec 04 17:01:03 GMT-03:00 2026","Fri Dec 04 17:01:04 GMT-03:00 2026","867","pytest_bdd_tests","test_shophub_homepage","","","","test_navegar_a_la_categoría_mens_clothes","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/shophub_homepage_pytestbdd.feature: Navegar a la categoría Men's Clothes"
-"passed","Fri Dec 04 17:17:17 GMT-03:00 2026","Fri Dec 04 17:18:25 GMT-03:00 2026","68170","web_tests.tests_shophub","test_shophub_login","","","","test_successful_login","
-    Verificar que un usuario puede iniciar sesión correctamente usando credenciales válidas.
-
-    Validaciones completas:
-    - Redirección exitosa
-    - Cambio de estado del botón Login/Logout
-    - Ausencia de mensajes de error
-    - URL actualizada (si aplica)
+"passed","Mon Dec 07 21:54:07 GMT-03:00 2026","Mon Dec 07 21:54:07 GMT-03:00 2026","116","api_tests","test_user_signup_invalid","","","","test_signup_with_invalid_email","
+    TC-API-02: Registrar con email inválido (Negativo).
     "
-"passed","Fri Dec 04 16:58:52 GMT-03:00 2026","Fri Dec 04 16:58:52 GMT-03:00 2026","56","api_tests","test_get_flight","","","","test_get_flight_by_id","
-    TC-API-17: Obtener vuelo.
-    "
-"passed","Fri Dec 04 17:16:53 GMT-03:00 2026","Fri Dec 04 17:16:54 GMT-03:00 2026","294","web_tests.tests_shophub","test_search_product_by_nonexistent_name","","","","test_search_product_by_nonexistent_name","
-    TC-WEB-12: Buscar producto por nombre inexistente.
-    Dado que la tienda de prueba no tiene funcionalidad de búsqueda implementada,
-    esta prueba valida que el campo de búsqueda acepte cualquier texto sin errores,
-    y que la página no se rompa al realizar la búsqueda.
-    "
-"passed","Fri Dec 04 16:58:48 GMT-03:00 2026","Fri Dec 04 16:58:48 GMT-03:00 2026","71","api_tests","test_get_airport","","","","test_get_airport_by_iata_code","
-    TC-API-15: Obtener aeropuerto.
-    "
-"failed","Fri Dec 04 17:04:35 GMT-03:00 2026","Fri Dec 04 17:04:58 GMT-03:00 2026","23504","web_tests.tests_fake_cinema","test_card_format_validation","","","","test_reject_invalid_card_number","
-    TC-WEB-32: Verifica que el sistema rechace un número de tarjeta inválido
-    durante el proceso de pago, reflejando la verdad funcional para el usuario.
-    Ejemplo de tarjeta inválida: '1234-1234-1234-1234'
-    "
-"passed","Fri Dec 04 16:59:06 GMT-03:00 2026","Fri Dec 04 16:59:08 GMT-03:00 2026","1697","api_tests","test_update_user","","","","test_update_user_as_admin","
-    TC-API-08: Actualizar usuario.
-    Este test recibe 'admin_token' y 'new_user_data' de los fixtures.
-    "
-"passed","Fri Dec 04 16:58:44 GMT-03:00 2026","Fri Dec 04 16:58:46 GMT-03:00 2026","1636","api_tests","test_create_user_admin","","","","test_create_user_as_admin","
-    TC-API-06: Crear usuario como admin.
-    Este test recibe 'admin_token' y 'new_user_data' de los fixtures.
-    "
-"skipped","Fri Dec 04 16:58:55 GMT-03:00 2026","Fri Dec 04 16:58:55 GMT-03:00 2026","0","api_tests","test_get_payment","","","","test_get_payment_by_id","
-    TC-API-25: Obtener pago por ID.
-    Este test recibe 'user_token' y 'test_payment_id' de los fixtures.
-    "
-"passed","Fri Dec 04 17:12:22 GMT-03:00 2026","Fri Dec 04 17:12:23 GMT-03:00 2026","482","web_tests.tests_fake_cinema","test_select_movie_from_billboard","","","","test_select_movie_from_billboard","
-    TC-WEB-16: Selección de Película desde la Cartelera
-    - Descripción: Validar que el usuario pueda seleccionar 'Jurassic World: Renace' desde la cartelera.
-    - Resultado esperado: Se redirige al detalle de la película y muestra su título.
-    "
-"passed","Fri Dec 04 16:59:02 GMT-03:00 2026","Fri Dec 04 16:59:03 GMT-03:00 2026","51","api_tests","test_update_airport","","","","test_update_airport_as_admin","
-    TC-API-13: Actualizar aeropuerto.
-    Este test recibe 'admin_token' y 'airport_iata' de los fixtures.
-    "
-"passed","Fri Dec 04 17:01:05 GMT-03:00 2026","Fri Dec 04 17:01:16 GMT-03:00 2026","11373","web_tests.tests_fake_cinema","test_attempt_change_movie_without_confirming_selection","","","","test_attempt_change_movie_without_confirming_selection",""
-"skipped","Fri Dec 04 17:20:07 GMT-03:00 2026","Fri Dec 04 17:22:27 GMT-03:00 2026","139730","web_tests.tests_shophub","test_view_cart_contents","","","","test_view_cart_content_as_logged_in_user","
-    Caso de prueba: TC-WEB-10: Ver contenido del carrito
-    Objetivo: Verificar que un usuario autenticado pueda ver el contenido de su carrito de compras.
-    Esta prueba requiere un usuario autenticado y un producto agregado al carrito.
-
-    REFACTORIZADO: Usa métodos POM de LoginPage, CategoryPage, ProductPage y CartPage
-    en lugar de manipular el driver directamente.
-    "
-"passed","Fri Dec 04 16:58:37 GMT-03:00 2026","Fri Dec 04 16:58:37 GMT-03:00 2026","58","api_tests","test_cancel_booking","","","","test_cancel_booking_as_owner","
+"skipped","Mon Dec 07 21:53:21 GMT-03:00 2026","Mon Dec 07 21:53:21 GMT-03:00 2026","0","api_tests","test_cancel_booking","","","","test_cancel_booking_as_owner","
     TC-API-23: Cancelar reserva.
     Este test recibe 'user_token' y 'test_booking_id' de los fixtures.
     "
-"skipped","Fri Dec 04 16:59:06 GMT-03:00 2026","Fri Dec 04 16:59:06 GMT-03:00 2026","65","api_tests","test_update_booking_status","","","","test_update_booking_status_as_admin","
-    TC-API-34: Actualizar estado de reserva.
-    Este test recibe 'admin_token' y 'test_booking_id' de los fixtures.
-    "
-"passed","Fri Dec 04 17:04:59 GMT-03:00 2026","Fri Dec 04 17:06:14 GMT-03:00 2026","75485","web_tests.tests_fake_cinema","test_cart_visualization","","","","test_cart_visualization_before_payment","
-    TC-WEB-20: Visualización del Carrito antes del Pago
-    REFACTORIZADO: Cubre más métodos POM (is_summary_page_loaded, is_pay_button_visible,
-    get_summary_adults_text, get_summary_total_price_text).
-    "
-"passed","Fri Dec 04 17:01:03 GMT-03:00 2026","Fri Dec 04 17:01:03 GMT-03:00 2026","453","pytest_bdd_tests","test_shophub_homepage","","","","test_verificar_carga_de_la_página_principal","/home/runner/work/project-automation-cf/project-automation-cf/pytest_bdd_tests/features/shophub_homepage_pytestbdd.feature: Verificar carga de la página principal"
-"passed","Fri Dec 04 17:03:50 GMT-03:00 2026","Fri Dec 04 17:04:12 GMT-03:00 2026","21427","web_tests.tests_fake_cinema","test_attempt_to_pay_with_empty_card_number_field","","","","test_attempt_to_pay_with_empty_card_number_field","
-    TC-WEB-39: Intento de Pago con Campo de Número de Tarjeta Vacío
-    Esta prueba verifica que se muestra un mensaje de error: ""Completa este campo"".
-    El sistema no permite continuar. El formulario no se envía. El usuario no puede continuar con el pago.
-    "
-"skipped","Fri Dec 04 16:58:38 GMT-03:00 2026","Fri Dec 04 16:58:38 GMT-03:00 2026","0","api_tests","test_create_booking","","","","test_create_booking_as_user","
-    TC-API-20: Crear reserva.
-    Este test recibe 'user_token' y 'flight_id' de los fixtures.
-    "
-"passed","Fri Dec 04 17:07:17 GMT-03:00 2026","Fri Dec 04 17:07:30 GMT-03:00 2026","13565","web_tests.tests_fake_cinema","test_movie_navigation","","","","test_navigate_to_movie_detail_and_verify_title","
-    TC-WEB-14: Verificar información de película (CORREGIDO USANDO POM)
-    "
-"failed","Fri Dec 04 17:02:06 GMT-03:00 2026","Fri Dec 04 17:02:20 GMT-03:00 2026","14021","web_tests.tests_fake_cinema","test_attempt_purchase_with_invalid_ticket_type","","","","test_attempt_purchase_with_invalid_ticket_type","
+"failed","Mon Dec 07 22:05:32 GMT-03:00 2026","Mon Dec 07 22:14:29 GMT-03:00 2026","537802","web_tests.tests_fake_cinema","test_attempt_purchase_with_invalid_ticket_type","","","","test_attempt_purchase_with_invalid_ticket_type","
     TC-WEB-36: Intento de compra con tipo de boleto inválido, seleccionando un solo asiento
     El sistema debe mostrar un mensaje de error: ""La cantidad debe coincidir con los asientos seleccionados"".
     El botón ""Confirmar"" permanece inactivo hasta que se ingrese un valor válido.
     "
-"skipped","Fri Dec 04 16:58:46 GMT-03:00 2026","Fri Dec 04 16:58:46 GMT-03:00 2026","0","api_tests","test_delete_user","","","","test_delete_user_as_admin","
-    TC-API-09: Eliminar usuario.
-    Este test recibe 'admin_token' y 'test_user_id_to_delete' de los fixtures.
-    "
-"failed","Fri Dec 04 17:07:46 GMT-03:00 2026","Fri Dec 04 17:08:09 GMT-03:00 2026","23485","web_tests.tests_fake_cinema","test_page_reload_during_checkout_process","","","","test_page_reload_during_checkout_process","
-    TC-WEB-34: Verifica que, tras recargar la página durante el proceso de checkout,
-    el sistema mantenga el estado del carrito (asientos, productos) si se usa almacenamiento local o sesión segura,
-    y que NO aparezca el mensaje ""No hay productos en el carrito"". La prueba refleja la verdad funcional
-    para el usuario.
-    "
-"passed","Fri Dec 04 16:58:05 GMT-03:00 2026","Fri Dec 04 16:58:32 GMT-03:00 2026","27142","api_tests","test_airports_list","","","","test_list_airports",""
-"skipped","Fri Dec 04 16:58:41 GMT-03:00 2026","Fri Dec 04 16:58:41 GMT-03:00 2026","0","api_tests","test_create_payment","","","","test_create_payment_as_user","
-    TC-API-24: Crear pago.
-    Este test recibe 'user_token' y 'test_booking_id' de los fixtures.
-    "
-"failed","Fri Dec 04 17:07:05 GMT-03:00 2026","Fri Dec 04 17:07:15 GMT-03:00 2026","10480","web_tests.tests_fake_cinema","test_filtered_by_cinema","","","","test_filtered_by_cinema",""
-"passed","Fri Dec 04 17:12:09 GMT-03:00 2026","Fri Dec 04 17:12:22 GMT-03:00 2026","13296","web_tests.tests_fake_cinema","test_select_date_and_time","","","","test_select_date_and_time","
-    TC-WEB-17: Selección de Fecha y Hora de Proyección
-    - Descripción: Verificar que el usuario pueda elegir una fecha y la primera hora disponible.
-    - Resultado esperado: El sistema muestra la sala disponible y los asientos libres.
-    "
-"failed","Fri Dec 04 16:59:01 GMT-03:00 2026","Fri Dec 04 16:59:02 GMT-03:00 2026","1618","api_tests","test_simulated_errors","","","","test_signup_endpoint_returns_known_error","
-    Verificar que el endpoint /auth/signup devuelve un error conocido (500),
-    como parte del comportamiento simulado de la API.
-    "
-"passed","Fri Dec 04 17:14:10 GMT-03:00 2026","Fri Dec 04 17:16:20 GMT-03:00 2026","130194","web_tests.tests_shophub","test_add_product_to_cart_logged_in","","","","test_add_product_to_cart_as_logged_in_user","
+"passed","Tue Dec 08 00:08:24 GMT-03:00 2026","Tue Dec 08 00:10:30 GMT-03:00 2026","126010","web_tests.tests_shophub","test_add_product_to_cart_logged_in","","","","test_add_product_to_cart_as_logged_in_user","
     TC-WEB-08: Agregar producto al carrito como usuario autenticado.
 
     Precondiciones:
@@ -348,23 +221,150 @@
     - Producto: {TestData.TC_WEB_08.PRODUCT_NAME}
     - Categoría: {TestData.TC_WEB_08.CATEGORY}
     "
-"passed","Fri Dec 04 17:12:23 GMT-03:00 2026","Fri Dec 04 17:12:37 GMT-03:00 2026","14054","web_tests.tests_fake_cinema","test_select_seat_in_hall","","","","test_select_seat_in_hall","
-    TC-WEB-18: Selección de Asiento en la Sala (CORREGIDO)
+"passed","Mon Dec 07 21:53:37 GMT-03:00 2026","Mon Dec 07 21:53:37 GMT-03:00 2026","126","api_tests","test_get_airport","","","","test_get_airport_by_iata_code","
+    TC-API-15: Obtener aeropuerto.
     "
-"passed","Fri Dec 04 17:06:38 GMT-03:00 2026","Fri Dec 04 17:07:04 GMT-03:00 2026","26543","web_tests.tests_fake_cinema","test_fill_payment_data","","","","test_fill_payment_data","
+"passed","Mon Dec 07 21:53:59 GMT-03:00 2026","Mon Dec 07 21:54:00 GMT-03:00 2026","216","api_tests","test_update_flight","","","","test_update_flight_as_admin","
+    TC-API-18: Actualizar vuelo.
+    Este test ahora recibe 'admin_token' y 'flight_id' de los fixtures.
+    "
+"broken","Mon Dec 07 23:53:24 GMT-03:00 2026","Tue Dec 08 00:02:21 GMT-03:00 2026","537631","web_tests.tests_fake_cinema","test_page_reload_during_checkout_process","","","","test_page_reload_during_checkout_process","
+    TC-WEB-34: Verifica que, tras recargar la página durante el proceso de checkout,
+    el sistema mantenga el estado del carrito (asientos, productos) si se usa almacenamiento local o sesión segura,
+    y que NO aparezca el mensaje ""No hay productos en el carrito"". La prueba refleja la verdad funcional
+    para el usuario.
+    "
+"passed","Tue Dec 08 00:13:43 GMT-03:00 2026","Tue Dec 08 00:14:14 GMT-03:00 2026","30718","web_tests.tests_shophub","test_shophub_signup_valid","","","","test_register_new_user_with_valid_credentials","
+    TC-WEB-06: Registrar nuevo usuario con datos válidos.
+    Este test recibe 'driver' del fixture.
+    "
+"passed","Tue Dec 08 00:11:29 GMT-03:00 2026","Tue Dec 08 00:12:45 GMT-03:00 2026","75413","web_tests.tests_shophub","test_shophub_login","","","","test_successful_login","
+    Verificar que un usuario puede iniciar sesión correctamente usando credenciales válidas.
+
+    Validaciones completas:
+    - Redirección exitosa
+    - Cambio de estado del botón Login/Logout
+    - Ausencia de mensajes de error
+    - URL actualizada (si aplica)
+    "
+"passed","Mon Dec 07 21:56:18 GMT-03:00 2026","Mon Dec 07 21:56:33 GMT-03:00 2026","14616","web_tests.tests_fake_cinema","test_attempt_purchase_whithout_seat_selection","","","","test_attempt_purchase_whithout_seat_selection","
+    TC-WEB-35: Intento de Compra sin Selección de Asiento
+    La prueba que el botón ""Comprar boletos"" debe estar deshabilitado.
+    O bien, al intentar hacer clic, aparece un mensaje de error: ""Por favor, seleccione al menos un asiento"".
+    "
+"passed","Mon Dec 07 21:53:41 GMT-03:00 2026","Mon Dec 07 21:53:41 GMT-03:00 2026","115","api_tests","test_get_booking","","","","test_get_booking_by_id","
+    TC-API-22: Obtener reserva.
+    "
+"skipped","Tue Dec 08 00:13:22 GMT-03:00 2026","Tue Dec 08 00:13:43 GMT-03:00 2026","20666","web_tests.tests_shophub","test_shophub_signup_existing_email","","","","test_register_with_existing_email","
+    TC-WEB-07: Registrar con email ya existente (Negativo).
+    Este test recibe 'driver' del fixture.
+
+    REFACTORIZADO: Usa signup_page.get_error_message() del POM en vez de
+    driver.find_element(By.CSS_SELECTOR, "".error-message, .alert-danger"").
+    "
+"passed","Tue Dec 08 00:10:53 GMT-03:00 2026","Tue Dec 08 00:11:04 GMT-03:00 2026","10525","web_tests.tests_shophub","test_empty_cart","","","","test_empty_cart_shows_no_items","
+    TC-WEB-10b: Verificar que el carrito vacío no tiene items.
+    Navega directamente al carrito sin agregar productos.
+
+    COBERTURA: Ejecuta la rama 'except TimeoutException' de CartPage.get_cart_items(),
+    donde el mensaje 'Your Cart is Empty' permanece visible → retorna lista vacía.
+    "
+"passed","Tue Dec 08 00:06:22 GMT-03:00 2026","Tue Dec 08 00:06:35 GMT-03:00 2026","13492","web_tests.tests_fake_cinema","test_select_date_and_time","","","","test_select_date_and_time","
+    TC-WEB-17: Selección de Fecha y Hora de Proyección
+    - Descripción: Verificar que el usuario pueda elegir una fecha y la primera hora disponible.
+    - Resultado esperado: El sistema muestra la sala disponible y los asientos libres.
+    "
+"broken","Mon Dec 07 22:59:21 GMT-03:00 2026","Mon Dec 07 23:08:18 GMT-03:00 2026","537272","web_tests.tests_fake_cinema","test_card_format_validation","","","","test_reject_invalid_card_number","
+    TC-WEB-32: Verifica que el sistema rechace un número de tarjeta inválido
+    durante el proceso de pago, reflejando la verdad funcional para el usuario.
+    Ejemplo de tarjeta inválida: '1234-1234-1234-1234'
+    "
+"skipped","Tue Dec 08 00:12:45 GMT-03:00 2026","Tue Dec 08 00:13:22 GMT-03:00 2026","36223","web_tests.tests_shophub","test_shophub_login","","","","test_failed_login","
+    Verificar el comportamiento al ingresar credenciales inválidas.
+
+    Validaciones completas:
+    - Usuario permanece en página de login
+    - Mensaje de error visible (o comportamiento alternativo documentado)
+    - Estado NO cambia a logueado
+    - Botón Login sigue presente
+    "
+"passed","Tue Dec 08 00:08:21 GMT-03:00 2026","Tue Dec 08 00:08:22 GMT-03:00 2026","724","web_tests.tests_fake_cinema","test_validation_film_classification","","","","test_verify_film_classification_labels","
+    TC-WEB-29: Verifica que aparezca el texto de la clasificación en cada película.
+    Las clasificaciones esperadas son: A, B, B15, C.
+    "
+"passed","Mon Dec 07 21:53:53 GMT-03:00 2026","Mon Dec 07 21:53:53 GMT-03:00 2026","218","api_tests","test_root_endpoint","","","","test_root_endpoint_returns_welcome_message","
+    TC-API-33: Probar raíz de la API.
+    "
+"passed","Mon Dec 07 23:35:25 GMT-03:00 2026","Mon Dec 07 23:35:26 GMT-03:00 2026","606","web_tests.tests_fake_cinema","test_home_page_access","","","","test_verify_home_page_access","
+    TC-WEB-15: Verificación del Acceso a la Página Principal
+    "
+"failed","Mon Dec 07 21:53:53 GMT-03:00 2026","Mon Dec 07 21:53:53 GMT-03:00 2026","180","api_tests","test_list_users","","","","test_list_users_as_admin","
+    TC-API-05: Listar todos los usuarios (autenticado).
+    Este test recibe 'admin_token' de los fixtures.
+    "
+"passed","Mon Dec 07 21:53:28 GMT-03:00 2026","Mon Dec 07 21:53:29 GMT-03:00 2026","207","api_tests","test_create_booking","","","","test_create_booking_as_user","
+    TC-API-20: Crear reserva.
+    Este test recibe 'user_token' y 'flight_id' de los fixtures.
+    "
+"passed","Mon Dec 07 21:53:35 GMT-03:00 2026","Mon Dec 07 21:53:35 GMT-03:00 2026","101","api_tests","test_delete_flight","","","","test_delete_flight_as_admin","
+    TC-API-19: Eliminar vuelo.
+    Este test recibe 'admin_token' y 'flight_id' de los fixtures.
+    "
+"broken","Mon Dec 07 22:23:29 GMT-03:00 2026","Mon Dec 07 22:32:26 GMT-03:00 2026","537682","web_tests.tests_fake_cinema","test_attempt_return_home_page_from_cart","","","","test_test_attempt_return_home_page_from_cart_without_purchase","
+    TC-WEB-42: Verifica que el sistema redirige a la página principal.
+    Resultado esperado: el carrito no se vacía automáticamente o se mantiene con sesión de compra abierta.
+    "
+"passed","Mon Dec 07 21:53:24 GMT-03:00 2026","Mon Dec 07 21:53:24 GMT-03:00 2026","130","api_tests","test_client_error","","","","test_client_error_endpoint_returns_400","
+    TC-API-30: Probar error 400.
+    "
+"broken","Mon Dec 07 23:26:16 GMT-03:00 2026","Mon Dec 07 23:35:13 GMT-03:00 2026","537700","web_tests.tests_fake_cinema","test_fill_payment_data","","","","test_fill_payment_data","
     TC-WEB-22: Relleno de Datos de Pago (Formulario Checkout)
     TC-WEB-23: Completar el Pago Exitoso
     TC-WEB-24: Volver al Inicio tras Compra Exitosa
     TC-WEB-25: Validación de Campos Obligatorios en Checkout
     "
-"failed","Fri Dec 04 17:13:52 GMT-03:00 2026","Fri Dec 04 17:13:53 GMT-03:00 2026","859","web_tests.tests_fake_cinema","test_selection_aditional_food","","","","test_add_food_to_cart","
-       TC-WEB-28: Selección de comida adicional
+"failed","Mon Dec 07 21:53:33 GMT-03:00 2026","Mon Dec 07 21:53:34 GMT-03:00 2026","1725","api_tests","test_create_user_admin","","","","test_create_user_as_admin","
+    TC-API-06: Crear usuario como admin.
+    Este test recibe 'admin_token' y 'new_user_data' de los fixtures.
     "
-"passed","Fri Dec 04 16:59:01 GMT-03:00 2026","Fri Dec 04 16:59:01 GMT-03:00 2026","51","api_tests","test_root_endpoint","","","","test_root_endpoint_returns_welcome_message","
-    TC-API-33: Probar raíz de la API.
+"passed","Tue Dec 08 00:06:37 GMT-03:00 2026","Tue Dec 08 00:06:50 GMT-03:00 2026","13686","web_tests.tests_fake_cinema","test_select_seat_in_hall","","","","test_select_seat_in_hall","
+    TC-WEB-18: Selección de Asiento en la Sala (CORREGIDO)
     "
-"passed","Fri Dec 04 17:03:28 GMT-03:00 2026","Fri Dec 04 17:03:50 GMT-03:00 2026","21462","web_tests.tests_fake_cinema","test_attempt_to_pay_empty_email_field","","","","test_attempt_to_pay_empty_email_field","
-    TC-WEB-38: Intento de Pago con Campo Correo Electrónico Vacío
-    Esta prueba verifica que se muestra un mensaje de error: ""Completa este campo"".
-    El formulario no se envía. El usuario no puede continuar con el pago.
+"passed","Mon Dec 07 21:53:34 GMT-03:00 2026","Mon Dec 07 21:53:35 GMT-03:00 2026","105","api_tests","test_delete_airport","","","","test_delete_airport_as_admin","
+    TC-API-14: Eliminar aeropuerto.
+    Este test recibe 'admin_token' y 'airport_iata_code' de los fixtures.
+    "
+"broken","Mon Dec 07 23:17:17 GMT-03:00 2026","Mon Dec 07 23:26:15 GMT-03:00 2026","537890","web_tests.tests_fake_cinema","test_email_validation","","","","test_reject_invalid_email_format","
+    TC-WEB-33: Validación de Email Inválido
+    ⚠️ ESTA PRUEBA DOCUMENTA UN BUG: La app acepta emails inválidos como 'admin@demo'
+    RESULTADO ESPERADO: Debería rechazar el email y quedarse en checkout
+    RESULTADO REAL: Permite avanzar a confirmation (BUG)
+    "
+"passed","Mon Dec 07 21:53:53 GMT-03:00 2026","Mon Dec 07 21:53:55 GMT-03:00 2026","1618","api_tests","test_simulated_errors","","","","test_signup_endpoint_returns_known_error","
+    Verificar que el endpoint /auth/signup devuelve un error conocido (500),
+    como parte del comportamiento simulado de la API.
+    "
+"passed","Mon Dec 07 21:55:51 GMT-03:00 2026","Mon Dec 07 21:56:03 GMT-03:00 2026","11472","web_tests.tests_fake_cinema","test_attempt_change_movie_without_confirming_selection","","","","test_attempt_change_movie_without_confirming_selection",""
+"failed","Mon Dec 07 21:53:55 GMT-03:00 2026","Mon Dec 07 21:53:55 GMT-03:00 2026","106","api_tests","test_update_airport","","","","test_update_airport_as_admin","
+    TC-API-13: Actualizar aeropuerto.
+    Este test recibe 'admin_token' y 'airport_iata' de los fixtures.
+    "
+"passed","Mon Dec 07 21:54:03 GMT-03:00 2026","Mon Dec 07 21:54:05 GMT-03:00 2026","1703","api_tests","test_user_login_valid","","","","test_login_with_valid_credentials","
+    TC-API-03: Iniciar sesión con credenciales válidas.
+    "
+"passed","Mon Dec 07 21:53:37 GMT-03:00 2026","Mon Dec 07 21:53:37 GMT-03:00 2026","173","api_tests","test_flight_search_nyc_lon","","","","test_list_airports",""
+"passed","Tue Dec 08 00:11:05 GMT-03:00 2026","Tue Dec 08 00:11:06 GMT-03:00 2026","257","web_tests.tests_shophub","test_shophub_homepage","","","","test_can_open_shophub_and_check_title",""
+"skipped","Mon Dec 07 21:53:45 GMT-03:00 2026","Mon Dec 07 21:53:45 GMT-03:00 2026","0","api_tests","test_get_payment","","","","test_get_payment_by_id","
+    TC-API-25: Obtener pago por ID.
+    Este test recibe 'user_token' y 'test_payment_id' de los fixtures.
+    "
+"failed","Tue Dec 08 00:08:07 GMT-03:00 2026","Tue Dec 08 00:08:21 GMT-03:00 2026","13896","web_tests.tests_fake_cinema","test_using_navigation_buttons_without_saved_data","","","","test_cart_persists_after_page_reload",""
+"broken","Mon Dec 07 22:50:23 GMT-03:00 2026","Mon Dec 07 22:59:20 GMT-03:00 2026","537351","web_tests.tests_fake_cinema","test_attempt_to_pay_with_invalid_cvv","","","","test_attempt_to_pay_with_invalid_cvv_field","
+    TC-WEB-40: Intento de Pago con CVV Inválido
+    Esta prueba verifica que se muestra un mensaje de error: ""CVV debe tener exactamente 3 dígitos"".
+    El sistema no permite continuar. El formulario no se envía.
+    El usuario no puede continuar con el pago.
+
+    ⚠️ VERDAD FUNCIONAL ACTUAL: El sistema NO muestra mensaje de error y permite continuar.
+    Esta prueba debe FALLAR hasta que se implemente la validación adecuada.
     "
