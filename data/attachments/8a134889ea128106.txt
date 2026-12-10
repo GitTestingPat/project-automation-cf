@@ -1,0 +1,1 @@
+✅ Perfil obtenido con auth_token. Email: user_fe77b705-ebb2-4a9b-bc45-2e1227f3cdaa@test.com
