@@ -1,0 +1,2 @@
+✅ Usuario de prueba creado en fixture 'user_token': fixture_user_50421_h45@test.com
+✅ Reserva cancelada exitosamente. ID: bkg-10e99ea5
