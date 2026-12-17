@@ -1,0 +1,2 @@
+✅ Usuario de prueba creado en fixture 'user_token': fixture_user_28244_5bv@test.com
+✅ Reserva creada exitosamente. ID: bkg-6330b2d6, Vuelo ID: flt-06b8f710, Estado: draft
