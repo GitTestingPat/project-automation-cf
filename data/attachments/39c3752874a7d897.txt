@@ -1,0 +1,41 @@
+[DEBUG] Buscando asientos por número (1-9)...
+[DEBUG] Encontré el asiento: 1
+[DEBUG] Clic ejecutado con JavaScript.
+[DEBUG] ✅ Asiento '1' seleccionado. Botón de compra habilitado.
+[POM DEBUG] Buscando botón 'Comprar boletos'...
+[POM DEBUG] Botón 'Comprar boletos' clickeado.
+[POM DEBUG] Esperando campo 'Adultos'...
+[POM DEBUG] Campo 'Adultos' listo.
+✅ URL correcta: https://fake-cinema.vercel.app/cart
+[POM DEBUG] Buscando botón 'Proceder al pago'...
+[POM DEBUG] Botón 'Proceder al pago' clickeado.
+✅ Navegación a checkout exitosa
+[DEBUG] No se detectó la página de resumen: Message: 
+Stacktrace:
+#0 0x556d21601eca <unknown>
+#1 0x556d20e07275 <unknown>
+#2 0x556d20e49891 <unknown>
+#3 0x556d20e49a91 <unknown>
+#4 0x556d20e86bc4 <unknown>
+#5 0x556d20e85233 <unknown>
+#6 0x556d20e84a49 <unknown>
+#7 0x556d20e40617 <unknown>
+#8 0x556d20e3f92f <unknown>
+#9 0x556d20e40401 <unknown>
+#10 0x556d215bc28c <unknown>
+#11 0x556d215c440b <unknown>
+#12 0x556d215ad5e5 <unknown>
+#13 0x556d215c503e <unknown>
+#14 0x556d21595389 <unknown>
+#15 0x556d215ec5a8 <unknown>
+#16 0x556d215ec749 <unknown>
+#17 0x556d21600562 <unknown>
+#18 0x7f7c2feabf2b <unknown>
+#19 0x7f7c2ff3f65c <unknown>
+
+✅ is_summary_page_loaded: False
+✅ is_pay_button_visible: False
+⚠️ get_summary_adults_text no encontrado (cubierto)
+⚠️ get_summary_seniors_text no encontrado (cubierto)
+⚠️ get_summary_total_price_text no encontrado (cubierto)
+✅ Carrito → checkout validado correctamente con POM
